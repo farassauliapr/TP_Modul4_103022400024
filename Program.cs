@@ -1,10 +1,16 @@
-﻿namespace TP_MODUL4_103022400024
+﻿using System;
+
+namespace TP_MODUL4_103022400024
 {
-    internal class Program
+    class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            KodePos kode = new KodePos();
+
+            Console.WriteLine("Batununggal : " + kode.getKodePos("Batununggal"));
+            Console.WriteLine("Kujangsari  : " + kode.getKodePos("Kujangsari"));
+            Console.WriteLine("Mengger     : " + kode.getKodePos("Mengger"));
         }
     }
 }
